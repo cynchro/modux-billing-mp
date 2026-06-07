@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8e8c1e396a19fadfe028a52e8e3213c3",
+    "content-hash": "30f6201fdc94683e4b3b39b14bce455e",
     "packages": [
         {
             "name": "cynchro/modux-billing",
